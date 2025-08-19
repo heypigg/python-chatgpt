@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2025-05-30T13:45:22Z",
+    "level": "INFO",
+    "eventName": "ListBuckets",
+    "sourceIPAddress": "192.168.1.10",
+    "userAgent": "aws-cli/2.11"
+  },
+  {
+    "timestamp": "2025-05-30T13:46:55Z",
+    "level": "ERROR",
+    "eventName": "DeleteObject",
+    "sourceIPAddress": "192.168.1.22",
+    "userAgent": "aws-sdk-java"
+  },
+  {
+    "timestamp": "2025-05-30T13:47:01Z",
+    "level": "INFO",
+    "eventName": "PutObject",
+    "sourceIPAddress": "192.168.1.10",
+    "userAgent": "aws-cli/2.11"
+  }
+]
